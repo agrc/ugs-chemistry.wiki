@@ -14,4 +14,4 @@ HUC | Free Type | Stations:HUC8
 Parameter Group | List | Results:ParamGroup
 Parameter | Free Type (auto complete?) | Results:Param
 Date Range | From/To Dates | Results:SampleDate
-
+Organization ID | Free Type | Stations:OrgId

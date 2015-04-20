@@ -11,7 +11,7 @@ County | List | Stations:CountyCode
 Site Type | List | Stations:StationType
 Site ID | Free Type | Stations:StationId
 HUC | Free Type | Stations:HUC8
-Parameter Group | List | Results:ParamGroup
+Parameter Group | List with any/all buttons | Results:ParamGroup
 Parameter | Free Type (auto complete?) | Results:Param
 Date Range | From/To Dates | Results:SampleDate
 Organization ID | Free Type | Stations:OrgId
